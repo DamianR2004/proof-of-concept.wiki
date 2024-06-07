@@ -1,3 +1,22 @@
+# Schetsen 
+
+Sitemap:
+
+In deze sitemap is te zien welke routes we nodig hebben voor onze webiste. 
+
+[Naamloos 15.pdf](https://github.com/user-attachments/files/15735459/Naamloos.15.pdf)
+
+
+Wireflow:
+
+
+
+
+
+
+
+
+
 # Testen
 
 ## DOD
