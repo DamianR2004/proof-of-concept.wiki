@@ -9,9 +9,12 @@ In deze sitemap is te zien welke routes we nodig hebben voor onze webiste.
 
 Wireflow:
 
+Ook heb ik nog een wireflow gemaakt, hier is per stap op de site te zien wat er gebeurd en op welke pagina je zit. 
 
 
 
+
+[Naamloos 12.pdf](https://github.com/user-attachments/files/15737415/Naamloos.12.pdf)
 
 
 
