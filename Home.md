@@ -91,6 +91,60 @@ app.get('/', async function(request, response) {
 
 ```
 
+Daarna heb ik door middel van chart.js grafieken gemaakt. Alleen moest onze data er nog in staan. Normaal is het handig om dit met een foreach te doen maar nu is dit gedaan met een map array. De map functie zorgt ervoor dat je een hele nieuwe array terugkrijgt. 
+
+```
+
+  <div class="box">
+    <canvas id="ProductivityChart"  data-datasets="<%= teams.map(function(team) { return team.productivity }) %>" data-labels="<%= teams.map(function(team) { return team.name }) %>"></canvas>
+  </div>
+
+/* Met dit stukje code vraag je aan de teams data of je de productivity en naam terug kan krijgen. 
+
+
+```
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+Om de data in deze chart.js grafieken te krijgen moest ik dit ook nog aanpassen. Omdat hierboven van de data een variabele is gemaakt kan je deze weer makkelijk oproepen. Een probleem waar ik nog tegenaan liep was dat er per letter van de teams een nieuwe lijn in de grafiek kwam. Hiervoor heb ik 'split' gebruikt binnen javascript. Hiermee kan je kiezen wanneer er een nieuwe array moet worden aangemaakt. dit heb ik gedaan op de komma.
+
+Hieronder heb ik mijn code staan:
+
+
+```
+const sickdays = document.getElementById('SickdaysChart');
+if (sickdays) {
+    const labels = sickdays.dataset.labels.split(',') // met split is het mogelijk om een nieuwe array aan te maken als een bepaald character voorkomt
+    const sickdaysdata = sickdays.dataset.sickdaysdata.split(',')
+    
+    new Chart(sickdays, {
+      type: 'bar',
+      data: { 
+        labels: labels,
+        datasets: [{
+          label: 'Ziektedagen',
+          data: sickdaysdata,
+          borderWidth: 1,
+          backgroundColor: [
+            'rgb(159, 199, 152)',
+            'rgb(243, 234, 156)',
+            'rgb(164, 200, 233)',
+            
+          ]
+      }]
+      },
+      options: {
+        responsive: true
+        }
+      
+    });
+}
+
+```
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split
 
 
 
