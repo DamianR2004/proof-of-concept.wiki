@@ -157,6 +157,20 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 # Testen
 
+
+## User test 
+
+Voor de user-test wil ik de gebruiker 2 verschillende dingen laten uittesten.
+
+Scenario:
+
+Pieter wilt graag de statistieken van de verschillende teams zien. Hiermee krijt hij meer inzicht wat er goed gaat binnen de teams en wat nog minder. Ook wilt hij per medewerker zien wat ze hebben gedaan. Ook wilt hij graag dat je makkelijk naar een medewerker toe kan.
+
+
+
+
+
+
 ## DOD
 
  * Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
