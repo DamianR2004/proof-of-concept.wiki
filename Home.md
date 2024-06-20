@@ -270,9 +270,23 @@ https://github.com/DamianR2004/proof-of-concept/blob/main/views/employees.ejs
 
 Ik heb ook nog een test op mijn site laten lopen. Voor de hoofdpagina kwam er een score uit van 100 dit komt voornamelijk omdat de navigatiebalk goed accessible is en omdat de canvas elementen van Chart.js eigenlijk 'niks' betekenen neemt lighthouse dit niet mee. Op de employeespagina kreeg ik een score van 87. Dit komt omdat ik de form de bijbehorende select elementen nog geen matchende namen heb gegeven. Hieronder heb ik 2 fotos ingevoegd:
 
+## W3C TEST
 
 
-Code review Week 1:
+Naast de lighthouse test heb ik ook nog een W3C test gedaan. Ik heb dit zowel in de tweede als derde week gedaan. 
+Week 2: 
+
+![W3C1](https://github.com/DamianR2004/proof-of-concept/assets/144007686/22733b4b-57cc-4083-904a-3a850031c374)
+
+Week 3:
+
+![w3c2](https://github.com/DamianR2004/proof-of-concept/assets/144007686/48d93192-43de-4dda-96ed-6589aa597ce7)
+
+In de eerste week heb ik veel verschillende errors omdat ik dingen vergeet af te sluiten of juist teveel afsluit. Nadat we deze week onze code hebben laten nalopen door een klasgenoot
+
+
+
+## Code review Week 1:
 
 In de eerste week hebben we nog een code review gehad van onze begeleiders. Hierin heb ik verschillende tips en tops gekregen dit zijn:
 
