@@ -263,6 +263,11 @@ Hieronder heb ik de code en een filmpje neergezet:
 ```
 
 https://github.com/DamianR2004/proof-of-concept/blob/main/views/employees.ejs
+# Integreren
+
+Ik heb de site via render live gezet:
+
+https://proof-of-concept-7qzn.onrender.com
 
 # Testen
 
