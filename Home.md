@@ -1,4 +1,21 @@
-# Schetsen 
+# Analyseren
+
+Voor deze hebben wij een nieuwe opdracht gekregen namelijk: Ontwerp en bouw een responsive HR dashboard met dynamische data. Deze keer hebben we de opdracht gekregen van Rick en Youssra die hun stage hebben bij UncInc, dit is een bedrijf die verschillende (web)applicaties bouwt voor andere bedrijven. 
+En dan voornamelijk goede doelen.
+
+In deze wiki laat ik de opbouw en progressie van dit project zien door middel van de verschillende fases van de development-life-cycle.
+
+In de briefing/debriefing hebben we informatie verzameld die we zowel hebben opgezocht als hebben gekregen tijdens de briefing. Dit is een google docs document en heb ik hieronder gelinkt:
+
+https://docs.google.com/document/d/1vwh70I7XHls3C3B86RaRqtZnyk4gJ43Rf_Vhl0oJgrM/edit?pli=1#heading=h.fqpwc0xv17ws
+
+Van tevoren moesten we een mindmap maken met wat informatie over het bedrijf en haar doelen dezed heb ik hieronder neergezet:
+
+
+
+
+
+# Ontwerpen
 
 Sitemap:
 
@@ -287,13 +304,13 @@ Week 3:
 
 ![w3c2](https://github.com/DamianR2004/proof-of-concept/assets/144007686/48d93192-43de-4dda-96ed-6589aa597ce7)
 
-In de eerste week heb ik veel verschillende errors omdat ik dingen vergeet af te sluiten of juist teveel afsluit. Nadat we deze week onze code hebben laten nalopen door een klasgenoot
+In de eerste week heb ik veel verschillende errors omdat ik dingen vergeet af te sluiten of juist teveel afsluit. Nadat we deze week onze code hebben laten nalopen door een klasgenoot. Hier was te zien dat ik mijn HTML en CSS nog niet helemaal goed insprong. Dit is nu aangepast en daardoor heb ik deze problemen kunnen vinden en daarmee ook opgelost.
 
 
 
 ## Code review Week 1:
 
-In de eerste week hebben we nog een code review gehad van onze begeleiders. Hierin heb ik verschillende tips en tops gekregen dit zijn:
+In de eerste week hebben we nog een code review gehad van Rick en Youssra. Hierin heb ik verschillende tips en tops gekregen dit zijn:
 
 Tops: *  het menu(zowel navbar als zijmenu) zien er mooi uit.
       * Goed gebruik gemaakt van accesibility
@@ -309,7 +326,8 @@ Tips (issues):
 ## Sprintreview 
 
 Voor de sprintreview heb ik de issues die ik heb gekregen opgelost en de nieuwe dingen die ik heb gemaakt laten zien. 
-Wat erg leuk werd gevonden was het uitschuif menu aan de zijkant en de responsiveness. Daarnaast vonden ze het erg goed dat ik de data heb weten te halen uit de hygraph database. 
+Wat erg leuk werd gevonden was het uitschuif menu aan de zijkant en de responsiveness. Daarnaast vonden ze het erg goed dat ik alle data heb weten te halen uit de hygraph database. Aangezien dat best wel lastig was.
+Ook vonden ze het kleurgebruik erg leuk
 
 
 
