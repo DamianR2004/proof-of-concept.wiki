@@ -38,6 +38,39 @@ Ook is er in dit menu nog de optie om te wisselen tussen dark en lightmode.
 
 # Bouwen
 
+
+## Navigatiebar
+
+Voor het bouwen van de navigatiebar heb ik gekozen op deze goed accessible te maken .Door het gebruik van een details en summary element is het voor de gebruiker mogelijk om door de navigatiebalk heen te tabben. Als de gebruiker een screenreader gebruikt dan kan dit makkelijk gebruikt worden.
+
+Hieronder heb ik de code en een filmpje neergezet:
+
+```
+<header>
+  <div>
+    <img src="unc-inc-logo.png" alt="UncInc">
+      <details class="project-name">
+        <summary>Projecten</summary>
+          <nav>
+            <a href="grootemuseum.ejs">Grootemuseum</a>
+            <a href="HVC.ejs">HVC</a></summary>
+            <a href="veiligheidnl.ejs">Veiligheid NL</a>
+          </nav>
+      </details>
+
+      <details class="team-name">
+         <summary>Teams</summary>
+           <nav>
+              <a href="#"">Gecko</a>
+              <a href="#">Cheetah</a></summary>
+              <a href="#">Pelican</a>
+           </nav>
+       </details>
+```
+
+https://github.com/DamianR2004/proof-of-concept/assets/144007686/a4343aab-9030-4c3c-8c41-a303ff34933e
+
+
 ## Gebruik van Chart.js en data ophalen uit de hygraph API
 
 Voor deze opdracht moeten we gebruik maken van een nieuwe API. Dit is hygraph en werkt toch anders dan Directus. Zo moeten we door middel van een Apollo Explorer queries schrijven in het server.js bestand. Daarmee kunnen we de data terug zetten in een EJS bestand.
@@ -146,16 +179,44 @@ if (sickdays) {
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split
 
+## Employees pagina
 
+Voor de employees pagina heb ik gekozen om een grid-systeem te bouwen waar alle employees in voorkomen. Eerst heb ik met hygraph de verschillende stukjes data voor de employees opgehaald en dit later in ejs verwerkt zodat ik er mee verder kon. Met css heb ik een grid gemaakt die ook responsive is. Zo krijgen de mensen op mobiel 1 kaartje en op desktop 3 kaartjes naast elkaar. 
+Ik had nog graag het filter en zoeksysteem werkend willen krijgen maar door te weinig tijd is dit helaas niet meer gelukt.
 
+Hieronder heb ik de code en een filmpje neergezet:
 
-## Navigatiebar
-
-
-
-
+https://github.com/DamianR2004/proof-of-concept/blob/main/views/employees.ejs
 
 # Testen
+
+## Lighthouse
+
+Ik heb ook nog een test op mijn site laten lopen. Voor de hoofdpagina kwam er een score uit van 100 dit komt voornamelijk omdat de navigatiebalk goed accessible is en omdat de canvas elementen van Chart.js eigenlijk 'niks' betekenen neemt lighthouse dit niet mee. Op de employeespagina kreeg ik een score van 87. Dit komt omdat ik de form de bijbehorende select elementen nog geen matchende namen heb gegeven. Hieronder heb ik 2 fotos ingevoegd:
+
+
+
+Code review Week 1:
+
+In de eerste week hebben we nog een code review gehad van onze begeleiders. Hierin heb ik verschillende tips en tops gekregen dit zijn:
+
+Tops: *  het menu(zowel navbar als zijmenu) zien er mooi uit.
+      * Goed gebruik gemaakt van accesibility
+
+Tips (issues): 
+
+* Het API token staat er nu dubbel in
+* Gebruimk dezelfde size units
+* Gebruik maar 1 form(nu heb ik er meerdere die de zelfde verbinding nodig hebben).
+* Overbodig summary element
+
+
+## Sprintreview 
+
+Voor de sprintreview heb ik de issues die ik heb gekregen opgelost en de nieuwe dingen die ik heb gemaakt laten zien. 
+Wat erg leuk werd gevonden was het uitschuif menu aan de zijkant en de responsiveness. Daarnaast vonden ze het erg goed dat ik de data heb weten te halen uit de hygraph database. 
+
+
 
 
 ## User test 
