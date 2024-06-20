@@ -186,6 +186,82 @@ Ik had nog graag het filter en zoeksysteem werkend willen krijgen maar door te w
 
 Hieronder heb ik de code en een filmpje neergezet:
 
+```
+.employees-header{
+  display: flex;
+  justify-content: center;
+  font-size: 4vw;
+}
+
+
+.employee-filter{
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: var(--header4-text);
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+
+.employee-cards{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.5em;
+  padding: 30px;
+  
+
+
+  & img{
+    border-radius: 50%;
+    height: 10rem;
+    width: 10rem;
+
+
+  }
+
+
+  & li{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 5px;
+  }
+
+
+}
+
+
+.employee-card-details{
+  border: solid 3px;
+  border-radius: 5%;
+
+
+  & p{
+    color: var(--text-color);
+  }
+  &:hover{
+    transform: scale(1.05);
+    transition: .3s ease-in-out;
+    cursor: pointer;
+
+
+  }
+}
+
+
+@media (width < 65.5rem){
+  .employee-cards{
+    grid-template-columns: repeat(2,1fr);
+}
+}
+@media (width < 40.5rem){
+  .employee-cards{
+    grid-template-columns: repeat(1,1fr);
+}
+}
+```
+
 https://github.com/DamianR2004/proof-of-concept/blob/main/views/employees.ejs
 
 # Testen
