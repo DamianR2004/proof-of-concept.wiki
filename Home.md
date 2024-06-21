@@ -327,30 +327,4 @@ Tips (issues):
 
 Voor de sprintreview heb ik de issues die ik heb gekregen opgelost en de nieuwe dingen die ik heb gemaakt laten zien. 
 Wat erg leuk werd gevonden was het uitschuif menu aan de zijkant en de responsiveness. Daarnaast vonden ze het erg goed dat ik alle data heb weten te halen uit de hygraph database. Aangezien dat best wel lastig was.
-Ook vonden ze het kleurgebruik erg leuk
-
-
-
-
-## User test 
-
-Voor de user-test wil ik de gebruiker 2 verschillende dingen laten uittesten.
-
-Scenario:
-
-Pieter wilt graag de statistieken van de verschillende teams zien. Hiermee krijt hij meer inzicht wat er goed gaat binnen de teams en wat nog minder. Ook wilt hij per medewerker zien wat ze hebben gedaan. Ook wilt hij graag dat je makkelijk naar een medewerker toe kan.
-
-
-
-
-
-
-## DOD
-
- * Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
- * Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
- * Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet  bouwen
- * Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
- * Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
- * Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
- * De code staat op Github en heeft een live url
+Ook vonden ze het kleurgebruik erg leuk.
